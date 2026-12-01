@@ -13,6 +13,7 @@ This repository contains the Unity source and tests for the 1.0.0 portfolio rele
 | WebGL in a browser | [Play Baristack on itch.io](https://barkahmauludi.itch.io/baristack) |
 | Signed Android APK | Download `baristack-1.0.0.apk` from the same itch.io page |
 | Portfolio embed | [Play Baristack on the portfolio](https://www.barkahmauludi.com/games/baristack) |
+| Gameplay demo | [Watch the 34-second demo on YouTube](https://www.youtube.com/watch?v=mj8Q9gUM3mw) |
 
 Android uses Google test ads. WebGL uses demo ads. Remove Ads (Demo) simulates ownership with no payment. itch.io is the sole Android distribution channel. Progress may fail to persist when the WebGL game runs inside a Safari iframe. [Unity browser compatibility](https://docs.unity.com/en-us/engine/6000.3/manual/platform-specific/webgl/intro/browsercompatibility)
 
