@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 27b13c2ced31e0f48b6b3cfee8ba52be, type: 3}
+  m_Name: DrinkCatalog
+  m_EditorClassIdentifier: Baristack.Game::Baristack.Game.Content.DrinkCatalog
+  _drinks:
+  - id: coffee
+    displayName: Coffee
+    color: {r: 0.42, g: 0.26, b: 0.15, a: 1}
+    symbol: {fileID: 21300000, guid: eed6837878c982244b6aeabc762bf72c, type: 3}
+    layerTint: {r: 0.536, g: 0.408, b: 0.32, a: 1}
+  - id: matcha
+    displayName: Matcha
+    color: {r: 0.5, g: 0.7, b: 0.28, a: 1}
+    symbol: {fileID: 21300000, guid: cd902d1715dfb794fb2361b09367527c, type: 3}
+    layerTint: {r: 0.6, g: 0.76, b: 0.424, a: 1}
+  - id: strawberry
+    displayName: Strawberry Milk
+    color: {r: 0.96, g: 0.56, b: 0.69, a: 1}
+    symbol: {fileID: 21300000, guid: 42905082f4ef50840a03a62e17ad7fbf, type: 3}
+    layerTint: {r: 0.968, g: 0.648, b: 0.752, a: 1}
+  - id: taro
+    displayName: Taro
+    color: {r: 0.61, g: 0.48, b: 0.84, a: 1}
+    symbol: {fileID: 21300000, guid: e6a3d28d1c208a848a339604e2b6b885, type: 3}
+    layerTint: {r: 0.688, g: 0.584, b: 0.872, a: 1}
+  - id: mango
+    displayName: Mango
+    color: {r: 1, g: 0.65, b: 0.17, a: 1}
+    symbol: {fileID: 21300000, guid: c7f0c77ddaf91ce45b2af5518582a655, type: 3}
+    layerTint: {r: 1, g: 0.71999997, b: 0.336, a: 1}
+  - id: blueberry
+    displayName: Blueberry
+    color: {r: 0.25, g: 0.44, b: 0.85, a: 1}
+    symbol: {fileID: 21300000, guid: 7151b22d39b1d204bb6f27a3f5b7deea, type: 3}
+    layerTint: {r: 0.4, g: 0.552, b: 0.88, a: 1}
+  - id: mint
+    displayName: Mint
+    color: {r: 0.31, g: 0.82, b: 0.71, a: 1}
+    symbol: {fileID: 21300000, guid: 8c1eec850f6aa924c9eea3537016abc3, type: 3}
+    layerTint: {r: 0.448, g: 0.856, b: 0.768, a: 1}
+  - id: lemontea
+    displayName: Lemon Tea
+    color: {r: 0.96, g: 0.84, b: 0.28, a: 1}
+    symbol: {fileID: 21300000, guid: 6485e2e923f96234d82be62fd18cfe19, type: 3}
+    layerTint: {r: 0.968, g: 0.872, b: 0.424, a: 1}

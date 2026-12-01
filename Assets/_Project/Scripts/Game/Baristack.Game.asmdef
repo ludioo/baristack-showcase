@@ -1,0 +1,20 @@
+{
+    "name": "Baristack.Game",
+    "rootNamespace": "Baristack.Game",
+    "references": [
+        "Baristack.Core",
+        "Baristack.Services",
+        "Unity.InputSystem",
+        "DOTween.Modules",
+        "Unity.TextMeshPro"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

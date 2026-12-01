@@ -1,0 +1,27 @@
+{
+    "name": "Baristack.Services",
+    "rootNamespace": "Baristack.Services",
+    "references": [
+        "Baristack.Core"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [
+        {
+            "name": "com.google.ads.mobile",
+            "expression": "11.7.0",
+            "define": "BARISTACK_GMA"
+        },
+        {
+            "name": "com.google.firebase.analytics",
+            "expression": "14.2.0",
+            "define": "BARISTACK_FIREBASE"
+        }
+    ],
+    "noEngineReferences": false
+}

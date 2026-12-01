@@ -1,0 +1,52 @@
+{
+    "schemaVersion": 1,
+    "id": "L013",
+    "index": 13,
+    "capacity": 4,
+    "cups": [
+        {
+            "layers": [
+                "strawberry",
+                "matcha",
+                "coffee",
+                "matcha"
+            ]
+        },
+        {
+            "layers": [
+                "coffee",
+                "taro",
+                "strawberry",
+                "coffee"
+            ]
+        },
+        {
+            "layers": [
+                "coffee",
+                "matcha",
+                "taro",
+                "taro"
+            ]
+        },
+        {
+            "layers": [
+                "strawberry",
+                "strawberry",
+                "taro",
+                "matcha"
+            ]
+        },
+        {
+            "layers": []
+        },
+        {
+            "layers": []
+        }
+    ],
+    "par": 12,
+    "parIsOptimal": true,
+    "difficulty": "medium",
+    "source": "generator-v1",
+    "seed": 20274128,
+    "tutorial": ""
+}

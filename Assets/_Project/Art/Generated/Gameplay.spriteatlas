@@ -1,0 +1,115 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!687078895 &4343727234628468602
+SpriteAtlas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Gameplay
+  m_EditorData:
+    serializedVersion: 2
+    textureSettings:
+      serializedVersion: 2
+      anisoLevel: 1
+      compressionQuality: 50
+      maxTextureSize: 2048
+      textureCompression: 0
+      filterMode: 1
+      generateMipMaps: 0
+      readable: 0
+      crunchedCompression: 0
+      sRGB: 1
+    platformSettings:
+    - serializedVersion: 4
+      m_BuildTarget: DefaultTexturePlatform
+      m_MaxTextureSize: 1024
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: -1
+      m_TextureCompression: 1
+      m_CompressionQuality: 50
+      m_CrunchedCompression: 0
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 0
+      m_IgnorePlatformSupport: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    packingSettings:
+      serializedVersion: 2
+      padding: 4
+      blockOffset: 1
+      allowAlphaSplitting: 0
+      enableRotation: 0
+      enableTightPacking: 0
+      enableAlphaDilation: 0
+    secondaryTextureSettings: {}
+    variantMultiplier: 1
+    packables:
+    - {fileID: 102900000, guid: 7de573235539c3544924e27d0a1bb221, type: 3}
+    bindAsDefault: 1
+    isAtlasV2: 0
+    cachedData: {fileID: 0}
+    packedSpriteRenderDataKeys:
+    - bd54a270f81809b4e9437e8d29ab0d57: 21300000
+    - b8a803813e525a843aff135f6d46c678: 21300000
+    - 42905082f4ef50840a03a62e17ad7fbf: 21300000
+    - 982b73e4306da8148ae071294fb8584d: 21300000
+    - 8c1eec850f6aa924c9eea3537016abc3: 21300000
+    - 810edc1619d9ebf4ca66c7f5996967e0: 21300000
+    - 93803e0702d5ff642aef95e7975528f8: 21300000
+    - cd902d1715dfb794fb2361b09367527c: 21300000
+    - dc5991771b9a641438369946f222b64b: 21300000
+    - 3bf3fe68349ae85429615b1c63d70141: 21300000
+    - eed6837878c982244b6aeabc762bf72c: 21300000
+    - 6485e2e923f96234d82be62fd18cfe19: 21300000
+    - 3502753a26599934fbac4662699a7568: 21300000
+    - 4fd2567a7872d4a4d83947d52fad5269: 21300000
+    - 940ef9ab8c7fab64ba351975b4022d83: 21300000
+    - 7151b22d39b1d204bb6f27a3f5b7deea: 21300000
+    - c7f0c77ddaf91ce45b2af5518582a655: 21300000
+    - e6a3d28d1c208a848a339604e2b6b885: 21300000
+    - f77cedcee59852b41b253429d3e51ba6: 21300000
+  m_MasterAtlas: {fileID: 0}
+  m_PackedSprites:
+  - {fileID: 21300000, guid: bd54a270f81809b4e9437e8d29ab0d57, type: 3}
+  - {fileID: 21300000, guid: b8a803813e525a843aff135f6d46c678, type: 3}
+  - {fileID: 21300000, guid: 42905082f4ef50840a03a62e17ad7fbf, type: 3}
+  - {fileID: 21300000, guid: 982b73e4306da8148ae071294fb8584d, type: 3}
+  - {fileID: 21300000, guid: 8c1eec850f6aa924c9eea3537016abc3, type: 3}
+  - {fileID: 21300000, guid: 810edc1619d9ebf4ca66c7f5996967e0, type: 3}
+  - {fileID: 21300000, guid: 93803e0702d5ff642aef95e7975528f8, type: 3}
+  - {fileID: 21300000, guid: cd902d1715dfb794fb2361b09367527c, type: 3}
+  - {fileID: 21300000, guid: dc5991771b9a641438369946f222b64b, type: 3}
+  - {fileID: 21300000, guid: 3bf3fe68349ae85429615b1c63d70141, type: 3}
+  - {fileID: 21300000, guid: eed6837878c982244b6aeabc762bf72c, type: 3}
+  - {fileID: 21300000, guid: 6485e2e923f96234d82be62fd18cfe19, type: 3}
+  - {fileID: 21300000, guid: 3502753a26599934fbac4662699a7568, type: 3}
+  - {fileID: 21300000, guid: 4fd2567a7872d4a4d83947d52fad5269, type: 3}
+  - {fileID: 21300000, guid: 940ef9ab8c7fab64ba351975b4022d83, type: 3}
+  - {fileID: 21300000, guid: 7151b22d39b1d204bb6f27a3f5b7deea, type: 3}
+  - {fileID: 21300000, guid: c7f0c77ddaf91ce45b2af5518582a655, type: 3}
+  - {fileID: 21300000, guid: e6a3d28d1c208a848a339604e2b6b885, type: 3}
+  - {fileID: 21300000, guid: f77cedcee59852b41b253429d3e51ba6, type: 3}
+  m_PackedSpriteNamesToIndex:
+  - tutorial-hand
+  - shadow
+  - symbol_heart
+  - cup_outline
+  - symbol_plus
+  - cup_highlight
+  - coin
+  - symbol_triangle
+  - glow
+  - counter
+  - symbol_circle
+  - symbol_ring
+  - cup_body
+  - liquid_mid
+  - liquid_bottom
+  - symbol_star
+  - symbol_square
+  - symbol_diamond
+  - bg_gradient
+  m_RenderDataMap: {}
+  m_Tag: Gameplay
+  m_IsVariant: 0

@@ -1,0 +1,44 @@
+{
+    "schemaVersion": 1,
+    "id": "L007",
+    "index": 7,
+    "capacity": 4,
+    "cups": [
+        {
+            "layers": [
+                "strawberry",
+                "coffee",
+                "strawberry",
+                "matcha"
+            ]
+        },
+        {
+            "layers": [
+                "coffee",
+                "matcha",
+                "coffee",
+                "strawberry"
+            ]
+        },
+        {
+            "layers": [
+                "strawberry",
+                "coffee",
+                "matcha",
+                "matcha"
+            ]
+        },
+        {
+            "layers": []
+        },
+        {
+            "layers": []
+        }
+    ],
+    "par": 9,
+    "parIsOptimal": true,
+    "difficulty": "easy",
+    "source": "generator-v1",
+    "seed": 20268127,
+    "tutorial": ""
+}

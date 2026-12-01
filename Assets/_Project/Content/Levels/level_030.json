@@ -1,0 +1,76 @@
+{
+    "schemaVersion": 1,
+    "id": "L030",
+    "index": 30,
+    "capacity": 4,
+    "cups": [
+        {
+            "layers": [
+                "taro",
+                "mint",
+                "coffee",
+                "taro"
+            ]
+        },
+        {
+            "layers": [
+                "strawberry",
+                "strawberry",
+                "blueberry",
+                "strawberry"
+            ]
+        },
+        {
+            "layers": [
+                "mint",
+                "taro",
+                "taro",
+                "coffee"
+            ]
+        },
+        {
+            "layers": [
+                "mango",
+                "coffee",
+                "mint",
+                "mango"
+            ]
+        },
+        {
+            "layers": [
+                "blueberry",
+                "mango",
+                "strawberry",
+                "mint"
+            ]
+        },
+        {
+            "layers": [
+                "matcha",
+                "matcha",
+                "blueberry",
+                "mango"
+            ]
+        },
+        {
+            "layers": [
+                "matcha",
+                "blueberry",
+                "matcha",
+                "coffee"
+            ]
+        },
+        {
+            "layers": []
+        },
+        {
+            "layers": []
+        }
+    ],
+    "par": 20,
+    "parIsOptimal": true,
+    "difficulty": "hard",
+    "source": "generator-v1",
+    "seed": 20291127,
+    "tutorial": ""
+}

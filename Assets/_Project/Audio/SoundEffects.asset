@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 24b8799345d290c478e46ada13e31645, type: 3}
+  m_Name: SoundEffects
+  m_EditorClassIdentifier: Baristack.Services::Baristack.Services.Audio.SfxLibrary
+  _tap: {fileID: 8300000, guid: eea7d8510bc99e74f81a83a61fe1cb3c, type: 3}
+  _pour: {fileID: 8300000, guid: 845bbafcf6e22d5428fbd49208a801e3, type: 3}
+  _invalid: {fileID: 8300000, guid: c224dd53a465e8a458b3b4083960bec4, type: 3}
+  _cupComplete: {fileID: 8300000, guid: 35608856f44113e4d92dc3b9c8982b09, type: 3}
+  _win: {fileID: 8300000, guid: 057b8b452f366e244a89c9e24c9e3605, type: 3}
+  _star: {fileID: 8300000, guid: 3183755b958704247b67dd985b35c8da, type: 3}
+  _coin: {fileID: 8300000, guid: be4c3f65a66f30d4798e4f9f02214d09, type: 3}
+  _button: {fileID: 8300000, guid: acf9fd2d2dc57e74bb6100aba3762a8e, type: 3}
+  _panelOpen: {fileID: 8300000, guid: 9d7e06ca381e86d439c871d1d40d693f, type: 3}

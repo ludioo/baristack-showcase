@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "L002",
+  "index": 2,
+  "capacity": 4,
+  "cups": [
+    { "layers": ["coffee", "matcha", "taro"] },
+    { "layers": ["matcha", "taro", "coffee"] },
+    { "layers": ["taro", "coffee", "matcha"] },
+    { "layers": ["coffee", "matcha", "taro"] },
+    { "layers": [] },
+    { "layers": [] }
+  ],
+  "par": 9,
+  "parIsOptimal": true,
+  "difficulty": "tutorial",
+  "source": "handmade",
+  "seed": 0,
+  "tutorial": "undo"
+}
